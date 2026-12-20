@@ -14,6 +14,9 @@ Les titres de presse financière améliorent-ils la prédiction du sens du rende
 - 79 678 titres de presse
 - 18 024 lignes après assemblage
 
+Les données brutes sont disponibles sur Google Drive (dossier `data` : `full_history.zip`, `nasdaq_exteral_data.csv`, `phrasebank.csv`) :
+https://drive.google.com/drive/folders/1nTMzAi3r_kW5KpCUrlgtCIa1VZe4Pyge?usp=sharing
+
 ## Résultats principaux
 
 - AUC avec les variables de marché seules : 0,512
